@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Logo do ARA 855: espelho de camarim com lâmpadas e pincel">
+  <rect x="28" y="14" width="104" height="118" rx="20" fill="#5b2330"/>
+  <rect x="42" y="28" width="76" height="90" rx="12" fill="#fff7ea"/>
+  <ellipse cx="80" cy="70" rx="24" ry="31" fill="#f3d9bd" stroke="#8a5a44" stroke-width="2.5"/>
+  <path d="M62 58 Q80 52 98 58 M64 88 Q80 80 96 88" fill="none" stroke="#6e4a2f" stroke-width="2.4"/>
+  <circle cx="70" cy="70" r="3" fill="#33241c"/><circle cx="90" cy="70" r="3" fill="#33241c"/>
+  <path d="M70 96 Q80 90 90 96 Q80 103 70 96z" fill="#a83e4e"/>
+  <g fill="#ffd98a" stroke="#d99a3d" stroke-width="1.5">
+    <circle cx="36" cy="22" r="6"/><circle cx="62" cy="18" r="6"/><circle cx="88" cy="18" r="6"/><circle cx="114" cy="22" r="6"/>
+    <circle cx="34" cy="52" r="6"/><circle cx="34" cy="84" r="6"/><circle cx="126" cy="52" r="6"/><circle cx="126" cy="84" r="6"/>
+    <circle cx="44" cy="122" r="6"/><circle cx="80" cy="126" r="6"/><circle cx="116" cy="122" r="6"/>
+  </g>
+  <path d="M118 146 l16 -34 l7 4 l-13 32z" fill="#7a2e3a"/>
+  <path d="M134 112 l7 -14 l7 4 l-7 14z" fill="#3d2b23"/>
+</svg>

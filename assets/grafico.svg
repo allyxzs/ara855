@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Minutos por zona do rosto na demonstração do ARA 855">
+  <rect width="820" height="460" fill="#fff7ea"/>
+  <text x="48" y="52" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#5b2330">ARA 855 · Maquiagem &amp; Caracterização</text>
+  <text x="48" y="80" font-family="Georgia, serif" font-size="16" fill="#7a5c4a">“Dona Cida, 82 anos” — minutos por zona do rosto (50 min de aplicação, camarim de 60 min)</text>
+  <text x="176" y="147" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">geral</text>
+  <rect x="190" y="128" width="520.0" height="26" rx="13" fill="#a83e4e"/>
+  <text x="722.0" y="147" font-family="monospace" font-size="13" fill="#7a5c4a">15 min · 3 passos</text>
+  <text x="176" y="187" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">olhos</text>
+  <rect x="190" y="168" width="277.3" height="26" rx="13" fill="#c98a4b"/>
+  <text x="479.3" y="187" font-family="monospace" font-size="13" fill="#7a5c4a">8 min · 1 passo</text>
+  <text x="176" y="227" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">sulcos</text>
+  <rect x="190" y="208" width="242.7" height="26" rx="13" fill="#5b7d8a"/>
+  <text x="444.7" y="227" font-family="monospace" font-size="13" fill="#7a5c4a">7 min · 1 passo</text>
+  <text x="176" y="267" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">testa</text>
+  <rect x="190" y="248" width="242.7" height="26" rx="13" fill="#7a5c3e"/>
+  <text x="444.7" y="267" font-family="monospace" font-size="13" fill="#7a5c4a">7 min · 1 passo</text>
+  <text x="176" y="307" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">boca</text>
+  <rect x="190" y="288" width="173.3" height="26" rx="13" fill="#2e6f6a"/>
+  <text x="375.3" y="307" font-family="monospace" font-size="13" fill="#7a5c4a">5 min · 1 passo</text>
+  <text x="176" y="347" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">bochechas</text>
+  <rect x="190" y="328" width="138.7" height="26" rx="13" fill="#c96f5e"/>
+  <text x="340.7" y="347" font-family="monospace" font-size="13" fill="#7a5c4a">4 min · 1 passo</text>
+  <text x="176" y="387" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#3d2b23">sobrancelhas</text>
+  <rect x="190" y="368" width="138.7" height="26" rx="13" fill="#8a5a44"/>
+  <text x="340.7" y="387" font-family="monospace" font-size="13" fill="#7a5c4a">4 min · 1 passo</text>
+  <text x="48" y="426" font-family="monospace" font-size="12.5" fill="#7a5c4a">face chart completo: ./bin/ara855 facechart · segurança de pele é orientação geral, não substitui dermatologista</text>
+</svg>
