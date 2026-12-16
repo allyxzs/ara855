@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara855
+          ./bin/ara855 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara855 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara855 grafico > /tmp/ara855-grafico.svg
+          diff assets/grafico.svg /tmp/ara855-grafico.svg
+      - name: Exemplo de ferimento teatral fictício
+        run: |
+          ./bin/ara855 validar exemplo/projeto-demo.json
+          ./bin/ara855 ficha exemplo/projeto-demo.json > /dev/null
